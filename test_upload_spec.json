@@ -1,0 +1,24 @@
+﻿{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Uploaded File API Test",
+    "version": "1.0.0"
+  },
+  "servers": [
+    { "url": "http://127.0.0.1:8213" }
+  ],
+  "paths": {
+    "/health": {
+      "get": {
+        "summary": "Health check",
+        "responses": { "200": { "description": "OK" } }
+      }
+    },
+    "/api/targets": {
+      "get": {
+        "summary": "List targets",
+        "responses": { "200": { "description": "OK" } }
+      }
+    }
+  }
+}
